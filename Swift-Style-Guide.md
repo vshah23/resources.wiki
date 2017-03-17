@@ -1,6 +1,6 @@
-WellPledge Swift Coding Standards
-=====
-Based heavily on Vokal's coding standards, found [here](https://engineering.vokal.io/iOS/Swift.md.html).
+#Needs To Be Updated For Swift 3!
+
+Based heavily on Vokal's coding standards.
 ##Using Swift
 * These standards apply to Swift 2.0 and later. 
 * Favor readability and clarity above fewer keystrokes.
