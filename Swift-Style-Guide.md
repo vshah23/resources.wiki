@@ -1,3 +1,5 @@
+# Needs To Be Updated For Swift 3!
+
 Based heavily on Vokal's coding standards.
 ## Using Swift
 * These standards apply to Swift 2.0 and later. 
