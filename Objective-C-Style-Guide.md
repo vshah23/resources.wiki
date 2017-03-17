@@ -1,6 +1,6 @@
-WellPledge Objective-C Style Guide
+Objective-C Style Guide
 =====
-Based heavily on Vokal's Objective-C style guide, found [here](https://engineering.vokal.io/iOS/Objective-C.md.html).
+Based heavily on Vokal's Objective-C style guide.
 
 ##When In Doubt
 If something isn't explicitly covered here you should generally refer to the [NYTimes Objective-C Style Guide](https://github.com/NYTimes/objective-c-style-guide). If you can't find a definitive answer there check with your colleagues and codify the answer here.
