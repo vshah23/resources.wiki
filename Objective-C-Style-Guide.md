@@ -1,5 +1,3 @@
-Objective-C Style Guide
-=====
 Based heavily on Vokal's Objective-C style guide.
 
 ##When In Doubt
