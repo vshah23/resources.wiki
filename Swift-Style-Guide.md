@@ -1,11 +1,11 @@
-#Needs To Be Updated For Swift 3!
+# Needs To Be Updated For Swift 3!
 
 Based heavily on Vokal's coding standards.
-##Using Swift
+## Using Swift
 * These standards apply to Swift 2.0 and later. 
 * Favor readability and clarity above fewer keystrokes.
 
-##Table of Contents
+## Table of Contents
 - [When In Doubt](#when-in-doubt)
 - [Native Swift Types](#native-swift-types)
 - [Class Prefixes](#class-prefixes)
@@ -31,7 +31,7 @@ Based heavily on Vokal's coding standards.
 - [Default Initializers](#default-initializers)
 - [Tuples](#tuples)
 
-##When In Doubt
+## When In Doubt
 If questions aren't addressed here refer to the style guides of [Github](https://github.com/github/swift-style-guide), [raywenderlich.com](https://github.com/raywenderlich/swift-style-guide), and [Apple](https://developer.apple.com/library/ios/documentation/Swift/Conceptual/Swift_Programming_Language/index.html#//apple_ref/doc/uid/TP40014097-CH3-ID0). If there are inconsistencies, our own standards take precedence.
 
 ## Native Swift Types
