@@ -1,12 +1,12 @@
 Based heavily on Vokal's Objective-C style guide.
 
-##When In Doubt
+## When In Doubt
 If something isn't explicitly covered here you should generally refer to the [NYTimes Objective-C Style Guide](https://github.com/NYTimes/objective-c-style-guide). If you can't find a definitive answer there check with your colleagues and codify the answer here.
 
-##AppDelegate Usage
+## AppDelegate Usage
 Avoid using the `AppDelegate` class for anything except `AppDelegate`-related activities (launching the app, closing the app, and responding to `UIApplicationDelegate` messages). Utility methods and global variables should *not* be in the `AppDelegate`. Put utility methods in their own classes or categories. Global variables should be extern variables or singletons or *anything* but in the `AppDelegate`.
 
-##Categories
+## Categories
 Categories are a fun way to glom methods onto existing classes. To avoid naming collisions always prefix your category methods with a lowercase three letter prefix. You should use the same prefix used throughout your project. For example:
 ```objective-c
 - (UIFont *)rdc_boldFontOfSize:(CGFloat)pointSize
@@ -14,7 +14,7 @@ Categories are a fun way to glom methods onto existing classes. To avoid naming 
 
 Note: This is optional when the category is on a completely internal class since you have control over method names. (If a category method has the same selector as a method in the class, it may not be clear which implementation is called.)
 	
-##Global Variables
+## Global Variables
 Rather than in the `AppDelegate`, global variables should be defined in a Constants.h/.m class using `FOUNDATION_EXPORT`.
 
 Example `Constants.h`:
@@ -66,11 +66,11 @@ static const struct {
 };
 ```
 
-##Internationalization
+## Internationalization
 
 Always use `NSLocalizedString` for user-facing strings. Even if your project is never localized the advantages of `NSLocalizedString` outweigh the few extra keystrokes required. NSHipster [provides more background information](http://nshipster.com/nslocalizedstring/).
 
-##Naming Guidelines
+## Naming Guidelines
 
 * Names should be descriptive and it is best to avoid abbreviations and acronyms. You should be able to read the code out loud, over the phone.
 
@@ -78,7 +78,7 @@ Always use `NSLocalizedString` for user-facing strings. Even if your project is 
 
 * Avoid temp variables. Be as descriptive as possible even if the variable does something very simple. If you have to use a non-descriptive variable name, then provide comments that explain what that specific block of code is doing. Especially avoid generic variable names like 'tmp', 'data', 'obj', 'res', etc.
 
-##Interface Builder practices
+## Interface Builder practices
 
 * Provide objects with *Xcode Specific Labels* to help yourself find them in the future
 	- Xcode Specific Labels should be descriptive ("Background ImageView" or "Login Button")
@@ -89,7 +89,7 @@ Always use `NSLocalizedString` for user-facing strings. Even if your project is 
 	- Begins with a capitalized word. This helps VoiceOver read the label with the appropriate inflection.
 	- Does not end with a period. The label is not a sentence and therefore should not end with a period.
 
-##File Names
+## File Names
 * Views
 
         XXXYourViewNameViewController.h
@@ -124,7 +124,7 @@ Always use `NSLocalizedString` for user-facing strings. Even if your project is 
 #### Variable Qualifiers
 When it comes to the variable qualifiers [introduced with ARC](https://developer.apple.com/library/ios/releasenotes/objectivec/rn-transitioningtoarc/Introduction/Introduction.html#//apple_ref/doc/uid/TP40011226-CH1-SW4), the qualifier (`__strong`, `__weak`, `__unsafe_unretained`, `__autoreleasing`, `__block`) should be placed between the asterisks and the variable name, e.g., `NSString *__weak text`.
 
-##Blocks
+## Blocks
 * [How Do I Declare A Block in Objective-C?](http://fuckingblocksyntax.com/)
 
 * Whenever you create a method that takes a block parameter, `typedef` the block for readability and maintainability.
@@ -133,7 +133,7 @@ When it comes to the variable qualifiers [introduced with ARC](https://developer
 
 * Be aware of [how blocks capture strong references to objects used in the block](https://developer.apple.com/library/ios/documentation/Cocoa/Conceptual/ProgrammingWithObjectiveC/WorkingwithBlocks/WorkingwithBlocks.html#//apple_ref/doc/uid/TP40011210-CH8-SW3), [potentially creating retain cycles](https://developer.apple.com/library/ios/documentation/Cocoa/Conceptual/ProgrammingWithObjectiveC/WorkingwithBlocks/WorkingwithBlocks.html#//apple_ref/doc/uid/TP40011210-CH8-SW16), know how to prevent such retain cycles using weak references, and [how to create temporary strong references from such weak references](http://dhoerl.wordpress.com/2013/04/23/i-finally-figured-out-weakself-and-strongself/).
 
-##Header Styling
+## Header Styling
 * As of Xcode 4.3 Apple [encourages the use of Class Extensions](http://www.friday.com/bbum/2009/09/11/class-extensions-explained/) to more effectively implement private methods and clean up header files.
 
 * Always implement `IBOutlet`s and `IBAction`s in your implementation file.
@@ -255,7 +255,7 @@ When it comes to the variable qualifiers [introduced with ARC](https://developer
 
     * For documentation generation, check out [VVDocumenter](https://github.com/onevcat/VVDocumenter-Xcode).
 
-##Implementation Styling
+## Implementation Styling
 * `#import` order (alphabetical within each section, blank line between sections)
 	* The class's own header
 	* Frameworks
@@ -302,7 +302,7 @@ When it comes to the variable qualifiers [introduced with ARC](https://developer
 		}
 		```
 
-##Method Styling
+## Method Styling
 * As of Xcode 4.4 there is no need to synthesize variables. Do not synthesize variables, let Xcode do it for you.
 
 * Use `#pragma mark - [section]` to mark the beginning of each logical group throughout the code. Doing this will make searching through the code for a specific method much simpler.
@@ -409,7 +409,7 @@ When it comes to the variable qualifiers [introduced with ARC](https://developer
 		                              };
 		```
 
-##Code Styling
+## Code Styling
 * Use Xcode's automatic indention.
 
 * Try to observe a 120 character wrap margin, but prioritize readability over line length
@@ -470,7 +470,7 @@ When it comes to the variable qualifiers [introduced with ARC](https://developer
 	}
 	```
 
-##NSNull, NULL, Nil, and nil
+## NSNull, NULL, Nil, and nil
 
 Checking if something is nothing can be complicated. Remember that `NSNull` objects are not `nil`. `NSNull` is a class implementing the singleton pattern; `[NSNull null]` returns a singleton instance of that class. It should only be used to represent `nil` objects in collections. Essentially:
 ```objective-c
