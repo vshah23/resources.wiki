@@ -1,7 +1,5 @@
-Based heavily on Vokal's Objective-C style guide.
-
 ## When In Doubt
-If something isn't explicitly covered here you should generally refer to the [NYTimes Objective-C Style Guide](https://github.com/NYTimes/objective-c-style-guide). If you can't find a definitive answer there check with your colleagues and codify the answer here.
+This guide is based heavily on the [NYTimes Objective-C Style Guide](https://github.com/NYTimes/objective-c-style-guide). If something isn't explicitly covered here you should generally refer to that instead. If you can't find a definitive answer there check with your colleagues and codify the answer here.
 
 ## AppDelegate Usage
 Avoid using the `AppDelegate` class for anything except `AppDelegate`-related activities (launching the app, closing the app, and responding to `UIApplicationDelegate` messages). Utility methods and global variables should *not* be in the `AppDelegate`. Put utility methods in their own classes or categories. Global variables should be extern variables or singletons or *anything* but in the `AppDelegate`.
