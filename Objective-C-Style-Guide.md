@@ -74,7 +74,7 @@ Always use `NSLocalizedString` for user-facing strings. Even if your project is 
 
 * If an abbreviation or acronym is used, it should be in the form of an accepted name that is generally well-known. (See Apple Documentation)
 
-* Avoid temp variables. Be as descriptive as possible even if the variable does something very simple. If you have to use a non-descriptive variable name, then provide comments that explain what that specific block of code is doing. Especially avoid generic variable names like 'tmp', 'data', 'obj', 'res', etc.
+* Avoid temp variables. Be as descriptive as possible even if the variable does something very simple. If you have to use a non-descriptive variable name, then provide comments that explain what that specific block of code is doing. Especially avoid generic variable names like `tmp`, `data`, `obj`, `res`, etc.
 
 ## Interface Builder practices
 
@@ -104,7 +104,7 @@ Always use `NSLocalizedString` for user-facing strings. Even if your project is 
 
         XXXYourCellNameCell.h
 
-##Variables
+## Variables
 * Variable names should be written in [camelCase](https://en.wikipedia.org/wiki/CamelCase), with the first word in lower case:
 	```objective-c
 	NSInteger numberOfThings;
